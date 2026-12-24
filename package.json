@@ -1,0 +1,14 @@
+{
+  "name": "restaurant-order-intelligence",
+  "version": "0.1.0",
+  "description": "Recommendations, customer segments, demand summary and a grounded LLM assistant for restaurant orders.",
+  "type": "module",
+  "private": true,
+  "author": "Luis Baptista",
+  "exports": "./src/index.js",
+  "scripts": {
+    "demo": "node scripts/demo.js",
+    "test": "node --test \"tests/*.test.js\""
+  },
+  "engines": { "node": ">=22" }
+}
